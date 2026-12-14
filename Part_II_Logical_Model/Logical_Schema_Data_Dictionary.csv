@@ -1,0 +1,149 @@
+Domain,Table,Attribute,Type (proposed),Key role,References
+Account and Customer Management,Account,AccountID,BIGINT,PK,
+Account and Customer Management,Account,CompanyCode,VARCHAR(255),,
+Account and Customer Management,Account,AccountName,VARCHAR(255),,
+Account and Customer Management,Account,Address,TEXT,,
+Account and Customer Management,Account,AccountStatus,VARCHAR(255),,
+Account and Customer Management,BillingAccount,BillingAccountID,BIGINT,PK,
+Account and Customer Management,BillingAccount,BillingAddress,TEXT,,
+Account and Customer Management,BillingAccount,InvoiceCategory,VARCHAR(255),,
+Account and Customer Management,BillingAccount,EmployeeClass,VARCHAR(255),,
+Account and Customer Management,AccountBilling,AccountBillingID,BIGINT,PK,
+Account and Customer Management,AccountBilling,AccountID,BIGINT,FK,Account.AccountID
+Account and Customer Management,AccountBilling,BillingAccountID,BIGINT,FK,BillingAccount.BillingAccountID
+Account and Customer Management,AccountBilling,StartDate,DATE,,
+Account and Customer Management,AccountBilling,EndDate,DATE,,
+Account and Customer Management,AccountLink,AccountLinkID,BIGINT,PK,
+Account and Customer Management,AccountLink,FromAccountID,BIGINT,FK,Account.AccountID
+Account and Customer Management,AccountLink,ToAccountID,BIGINT,FK,Account.AccountID
+Account and Customer Management,AccountLink,LinkType,VARCHAR(255),,
+Account and Customer Management,AccountLink,StartDate,DATE,,
+Account and Customer Management,AccountLink,EndDate,DATE,,
+Account and Customer Management,AccountAdmin,AdminID,BIGINT,PK,
+Account and Customer Management,AccountAdmin,AdminName,VARCHAR(255),,
+Account and Customer Management,AccountAdmin,Email,VARCHAR(255),,
+Account and Customer Management,AccountAdmin,Specialty,VARCHAR(255),,
+Account and Customer Management,AccountAdminAssignment,AssignmentID,BIGINT,PK,
+Account and Customer Management,AccountAdminAssignment,AccountID,BIGINT,FK,Account.AccountID
+Account and Customer Management,AccountAdminAssignment,AdminID,BIGINT,FK,AccountAdmin.AdminID
+Account and Customer Management,AccountAdminAssignment,SpecialtyRole,VARCHAR(255),,
+Account and Customer Management,AccountAdminAssignment,StartDate,DATE,,
+Account and Customer Management,AccountAdminAssignment,EndDate,DATE,,
+Account and Customer Management,AccountAlias,AliasID,BIGINT,PK,
+Account and Customer Management,AccountAlias,AccountID,BIGINT,FK,Account.AccountID
+Account and Customer Management,AccountAlias,LegacySystem,VARCHAR(255),,
+Account and Customer Management,AccountAlias,SourceRecordKey,VARCHAR(255),,
+Account and Customer Management,AccountAlias,OriginalAccountName,VARCHAR(255),,
+Account and Customer Management,Customer,CustomerID,BIGINT,PK,
+Account and Customer Management,Customer,CustomerName,VARCHAR(255),,
+Account and Customer Management,Customer,DateOfBirth,DATE,,
+Account and Customer Management,Customer,Email,VARCHAR(255),,
+Account and Customer Management,Customer,CustomerType,VARCHAR(255),,
+Account and Customer Management,AccountMember,MembershipID,BIGINT,PK,
+Account and Customer Management,AccountMember,CustomerID,BIGINT,FK,Customer.CustomerID
+Account and Customer Management,AccountMember,AccountID,BIGINT,FK,Account.AccountID
+Account and Customer Management,AccountMember,StartDate,DATE,,
+Account and Customer Management,AccountMember,EndDate,DATE,,
+Account and Customer Management,CustomerRelation,CustomerRelationID,BIGINT,PK,
+Account and Customer Management,CustomerRelation,FromCustomerID,BIGINT,FK,Customer.CustomerID
+Account and Customer Management,CustomerRelation,ToCustomerID,BIGINT,FK,Customer.CustomerID
+Account and Customer Management,CustomerRelation,RelationType,VARCHAR(255),,
+Account and Customer Management,CustomerRelation,StartDate,DATE,,
+Account and Customer Management,CustomerRelation,EndDate,DATE,,
+Associates and Sales Operations,Associate,AssociateID,BIGINT,PK,
+Associates and Sales Operations,Associate,AssociateName,VARCHAR(255),,
+Associates and Sales Operations,Associate,ContactInformation,TEXT,,
+Associates and Sales Operations,Associate,AssociateStatus,VARCHAR(255),,
+Associates and Sales Operations,WritingNumber,WritingNumberID,BIGINT,PK,
+Associates and Sales Operations,WritingNumber,AssociateID,BIGINT,FK,Associate.AssociateID
+Associates and Sales Operations,WritingNumber,LicenseNumber,VARCHAR(255),,
+Associates and Sales Operations,WritingNumber,State,VARCHAR(255),,
+Associates and Sales Operations,ManagerContract,ManagerContractID,BIGINT,PK,
+Associates and Sales Operations,ManagerContract,WritingNumberID,BIGINT,FK,WritingNumber.WritingNumberID
+Associates and Sales Operations,ManagerContract,SitCode,VARCHAR(255),,
+Associates and Sales Operations,ManagerContract,ParentManagerContractID,BIGINT,FK,ManagerContract.ManagerContractID
+Associates and Sales Operations,ManagerContract,TerritoryID,BIGINT,FK,Territory.TerritoryID
+Associates and Sales Operations,AssociateAccountRole,AssociateAccountRoleID,BIGINT,PK,
+Associates and Sales Operations,AssociateAccountRole,ManagerContractID,BIGINT,FK,ManagerContract.ManagerContractID
+Associates and Sales Operations,AssociateAccountRole,AccountID,BIGINT,FK,Account.AccountID
+Associates and Sales Operations,AssociateAccountRole,RoleType,VARCHAR(255),,
+Associates and Sales Operations,AssociateAccountRole,StartDate,DATE,,
+Associates and Sales Operations,AssociateAccountRole,EndDate,DATE,,
+Associates and Sales Operations,AssociateRelation,AssociateRelationID,BIGINT,PK,
+Associates and Sales Operations,AssociateRelation,FromAssociateID,BIGINT,FK,Associate.AssociateID
+Associates and Sales Operations,AssociateRelation,ToAssociateID,BIGINT,FK,Associate.AssociateID
+Associates and Sales Operations,AssociateRelation,RelationshipType,VARCHAR(255),,
+Associates and Sales Operations,Territory,TerritoryID,BIGINT,PK,
+Associates and Sales Operations,Territory,TerritoryName,VARCHAR(255),,
+Associates and Sales Operations,Territory,State,VARCHAR(255),,
+Associates and Sales Operations,Territory,Region,VARCHAR(255),,
+Associates and Sales Operations,Territory,District,VARCHAR(255),,
+Insurance Contracts and Benefits,ProductPlan,ProductPlanID,BIGINT,PK,
+Insurance Contracts and Benefits,ProductPlan,LineOfBusiness,VARCHAR(255),,
+Insurance Contracts and Benefits,ProductPlan,ProductSeries,VARCHAR(255),,
+Insurance Contracts and Benefits,ProductPlan,PlanName,VARCHAR(255),,
+Insurance Contracts and Benefits,Contract,ContractID,BIGINT,PK,
+Insurance Contracts and Benefits,Contract,ProductPlanID,BIGINT,FK,ProductPlan.ProductPlanID
+Insurance Contracts and Benefits,Contract,AccountID,BIGINT,FK,Account.AccountID
+Insurance Contracts and Benefits,Contract,EffectiveDate,DATE,,
+Insurance Contracts and Benefits,Contract,ContractStatus,VARCHAR(255),,
+Insurance Contracts and Benefits,ContractParty,ContractPartyID,BIGINT,PK,
+Insurance Contracts and Benefits,ContractParty,ContractID,BIGINT,FK,Contract.ContractID
+Insurance Contracts and Benefits,ContractParty,CustomerID,BIGINT,FK,Customer.CustomerID
+Insurance Contracts and Benefits,ContractParty,PartyRole,VARCHAR(255),,
+Insurance Contracts and Benefits,ContractParty,StartDate,DATE,,
+Insurance Contracts and Benefits,ContractParty,EndDate,DATE,,
+Insurance Contracts and Benefits,ContractBenefit,BenefitID,BIGINT,PK,
+Insurance Contracts and Benefits,ContractBenefit,ContractID,BIGINT,FK,Contract.ContractID
+Insurance Contracts and Benefits,ContractBenefit,BenefitType,VARCHAR(255),,
+Insurance Contracts and Benefits,ContractBenefit,RiderType,VARCHAR(255),,
+Insurance Contracts and Benefits,ContractBenefit,EffectiveDate,DATE,,
+Insurance Contracts and Benefits,BenefitParty,BenefitPartyID,BIGINT,PK,
+Insurance Contracts and Benefits,BenefitParty,BenefitID,BIGINT,FK,ContractBenefit.BenefitID
+Insurance Contracts and Benefits,BenefitParty,CustomerID,BIGINT,FK,Customer.CustomerID
+Insurance Contracts and Benefits,BenefitParty,BeneficiaryRole,VARCHAR(255),,
+Insurance Contracts and Benefits,ContractPremium,PremiumID,BIGINT,PK,
+Insurance Contracts and Benefits,ContractPremium,BenefitID,BIGINT,FK,ContractBenefit.BenefitID
+Insurance Contracts and Benefits,ContractPremium,SalesHistoryID,BIGINT,FK,ContractSalesHistory.SalesHistoryID
+Insurance Contracts and Benefits,ContractPremium,PremiumAmount,"NUMERIC(14,2)",,
+Insurance Contracts and Benefits,ContractPremium,BillingFrequency,VARCHAR(255),,
+Insurance Contracts and Benefits,ContractPremium,EffectiveDate,DATE,,
+Insurance Contracts and Benefits,ContractSalesHistory,SalesHistoryID,BIGINT,PK,
+Insurance Contracts and Benefits,ContractSalesHistory,ContractID,BIGINT,FK,Contract.ContractID
+Insurance Contracts and Benefits,ContractSalesHistory,ManagerContractID,BIGINT,FK,ManagerContract.ManagerContractID
+Insurance Contracts and Benefits,ContractSalesHistory,SoldAt,TIMESTAMP,,
+Insurance Contracts and Benefits,ContractSalesHistory,ActionType,VARCHAR(255),,
+Insurance Contracts and Benefits,CommissionAllocation,CommissionID,BIGINT,PK,
+Insurance Contracts and Benefits,CommissionAllocation,PremiumID,BIGINT,FK,ContractPremium.PremiumID
+Insurance Contracts and Benefits,CommissionAllocation,RecipientAssociateID,BIGINT,FK,Associate.AssociateID
+Insurance Contracts and Benefits,CommissionAllocation,CommissionAmount,"NUMERIC(14,2)",,
+Insurance Contracts and Benefits,ProductionCredit,CreditID,BIGINT,PK,
+Insurance Contracts and Benefits,ProductionCredit,PremiumID,BIGINT,FK,ContractPremium.PremiumID
+Insurance Contracts and Benefits,ProductionCredit,TerritoryID,BIGINT,FK,Territory.TerritoryID
+Insurance Contracts and Benefits,ProductionCredit,CreditAmount,"NUMERIC(14,2)",,
+Insurance Contracts and Benefits,AssociateBeneficiary,DesignationID,BIGINT,PK,
+Insurance Contracts and Benefits,AssociateBeneficiary,AssociateID,BIGINT,FK,Associate.AssociateID
+Insurance Contracts and Benefits,AssociateBeneficiary,CustomerID,BIGINT,FK,Customer.CustomerID
+Insurance Contracts and Benefits,AssociateBeneficiary,Share,"NUMERIC(9,4)",,
+Part II CDC PLACES Integration,ExternalDataset,DatasetID,BIGINT,PK,
+Part II CDC PLACES Integration,ExternalDataset,DatasetName,VARCHAR(255),,
+Part II CDC PLACES Integration,ExternalDataset,SourceURL,TEXT,,
+Part II CDC PLACES Integration,ExternalDataset,ReleaseYear,INTEGER,,
+Part II CDC PLACES Integration,ExternalDataset,StoragePath,TEXT,,
+Part II CDC PLACES Integration,GeographicArea,GeographicAreaID,BIGINT,PK,
+Part II CDC PLACES Integration,GeographicArea,CountyFIPS,CHAR(5),,
+Part II CDC PLACES Integration,GeographicArea,CountyName,VARCHAR(255),,
+Part II CDC PLACES Integration,GeographicArea,StateAbbr,CHAR(2),,
+Part II CDC PLACES Integration,HealthIndicator,IndicatorID,BIGINT,PK,
+Part II CDC PLACES Integration,HealthIndicator,IndicatorName,VARCHAR(255),,
+Part II CDC PLACES Integration,HealthIndicator,Category,VARCHAR(255),,
+Part II CDC PLACES Integration,HealthIndicator,Unit,VARCHAR(255),,
+Part II CDC PLACES Integration,AreaHealthObservation,ObservationID,BIGINT,PK,
+Part II CDC PLACES Integration,AreaHealthObservation,GeographicAreaID,BIGINT,FK,GeographicArea.GeographicAreaID
+Part II CDC PLACES Integration,AreaHealthObservation,IndicatorID,BIGINT,FK,HealthIndicator.IndicatorID
+Part II CDC PLACES Integration,AreaHealthObservation,DatasetID,BIGINT,FK,ExternalDataset.DatasetID
+Part II CDC PLACES Integration,AreaHealthObservation,Year,INTEGER,,
+Part II CDC PLACES Integration,AreaHealthObservation,Estimate,"NUMERIC(9,4)",,
+Part II CDC PLACES Integration,AreaHealthObservation,LowerCI,"NUMERIC(9,4)",,
+Part II CDC PLACES Integration,AreaHealthObservation,UpperCI,"NUMERIC(9,4)",,
+Part II CDC PLACES Integration,AreaHealthObservation,ValueType,VARCHAR(255),,

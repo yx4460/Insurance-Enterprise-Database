@@ -1,0 +1,1163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram name="Figure 1 Accounts and Customers" id="k4s0RDQ99n5emEDRLp3V">
+    <mxGraphModel dx="521" dy="671" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Account" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Account" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountID" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__CompanyCode" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="CompanyCode" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountName" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="AccountName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__Address" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Address" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountStatus" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="AccountStatus" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="BillingAccount" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="BillingAccount" vertex="1">
+          <mxGeometry height="128" width="285" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="BillingAccount__BillingAccountID" connectable="0" parent="BillingAccount" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK BillingAccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="BillingAccount__BillingAddress" connectable="0" parent="BillingAccount" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="BillingAddress" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="BillingAccount__InvoiceCategory" connectable="0" parent="BillingAccount" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="InvoiceCategory" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="BillingAccount__EmployeeClass" connectable="0" parent="BillingAccount" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="EmployeeClass" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountBilling" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AccountBilling" vertex="1">
+          <mxGeometry height="150" width="285" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountBilling__AccountBillingID" connectable="0" parent="AccountBilling" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AccountBillingID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountBilling__AccountID" connectable="0" parent="AccountBilling" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK AccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountBilling__BillingAccountID" connectable="0" parent="AccountBilling" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK BillingAccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountBilling__StartDate" connectable="0" parent="AccountBilling" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="StartDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountBilling__EndDate" connectable="0" parent="AccountBilling" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="EndDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdmin" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AccountAdmin" vertex="1">
+          <mxGeometry height="128" width="285" x="900" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdmin__AdminID" connectable="0" parent="AccountAdmin" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AdminID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdmin__AdminName" connectable="0" parent="AccountAdmin" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="AdminName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdmin__Email" connectable="0" parent="AccountAdmin" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="Email" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdmin__Specialty" connectable="0" parent="AccountAdmin" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Specialty" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdminAssignment" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AccountAdminAssignment" vertex="1">
+          <mxGeometry height="172" width="285" x="900" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdminAssignment__AssignmentID" connectable="0" parent="AccountAdminAssignment" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AssignmentID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdminAssignment__AccountID" connectable="0" parent="AccountAdminAssignment" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK AccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdminAssignment__AdminID" connectable="0" parent="AccountAdminAssignment" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK AdminID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdminAssignment__SpecialtyRole" connectable="0" parent="AccountAdminAssignment" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="SpecialtyRole" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdminAssignment__StartDate" connectable="0" parent="AccountAdminAssignment" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="StartDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAdminAssignment__EndDate" connectable="0" parent="AccountAdminAssignment" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="EndDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountLink" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AccountLink" vertex="1">
+          <mxGeometry height="172" width="285" x="470" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountLink__AccountLinkID" connectable="0" parent="AccountLink" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AccountLinkID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountLink__FromAccountID" connectable="0" parent="AccountLink" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK FromAccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountLink__ToAccountID" connectable="0" parent="AccountLink" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK ToAccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountLink__LinkType" connectable="0" parent="AccountLink" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="LinkType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountLink__StartDate" connectable="0" parent="AccountLink" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="StartDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountLink__EndDate" connectable="0" parent="AccountLink" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="EndDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAlias" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AccountAlias" vertex="1">
+          <mxGeometry height="150" width="285" x="40" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAlias__AliasID" connectable="0" parent="AccountAlias" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AliasID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAlias__AccountID" connectable="0" parent="AccountAlias" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK AccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAlias__LegacySystem" connectable="0" parent="AccountAlias" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="LegacySystem" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAlias__SourceRecordKey" connectable="0" parent="AccountAlias" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="SourceRecordKey" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountAlias__OriginalAccountName" connectable="0" parent="AccountAlias" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="OriginalAccountName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountMember" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AccountMember" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountMember__MembershipID" connectable="0" parent="AccountMember" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK MembershipID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountMember__CustomerID" connectable="0" parent="AccountMember" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK CustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountMember__AccountID" connectable="0" parent="AccountMember" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK AccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountMember__StartDate" connectable="0" parent="AccountMember" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="StartDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="AccountMember__EndDate" connectable="0" parent="AccountMember" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="EndDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Customer" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerID" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK CustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerName" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="CustomerName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__DateOfBirth" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="DateOfBirth" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__Email" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Email" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerType" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="CustomerType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerRelation" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="CustomerRelation" vertex="1">
+          <mxGeometry height="172" width="285" x="900" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerRelation__CustomerRelationID" connectable="0" parent="CustomerRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK CustomerRelationID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerRelation__FromCustomerID" connectable="0" parent="CustomerRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK FromCustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerRelation__ToCustomerID" connectable="0" parent="CustomerRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK ToCustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerRelation__RelationType" connectable="0" parent="CustomerRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="RelationType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerRelation__StartDate" connectable="0" parent="CustomerRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="StartDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerRelation__EndDate" connectable="0" parent="CustomerRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="EndDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="R01" edge="1" parent="1" source="Account" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.3;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5333333333333333;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountBilling" tooltip="AccountBilling.AccountID references Account.AccountID" value="R01">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="145" />
+              <mxPoint x="375" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R01p" connectable="0" parent="R01" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R01c" connectable="0" parent="R01" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R02" edge="1" parent="1" source="BillingAccount" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountBilling" tooltip="AccountBilling.BillingAccountID references BillingAccount.BillingAccountID" value="R02">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="182.5" y="330" />
+              <mxPoint x="182.5" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R02p" connectable="0" parent="R02" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R02c" connectable="0" parent="R02" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R03" edge="1" parent="1" source="Account" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.2807017543859649;exitY=1.0;exitDx=0;exitDy=0;entryX=0.2807017543859649;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountLink" tooltip="AccountLink.FromAccountID references Account.AccountID" value="R03 From">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R03p" connectable="0" parent="R03" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R03c" connectable="0" parent="R03" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R04" edge="1" parent="1" source="Account" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.7368421052631579;exitY=1.0;exitDx=0;exitDy=0;entryX=0.7368421052631579;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountLink" tooltip="AccountLink.ToAccountID references Account.AccountID" value="R04 To">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R04p" connectable="0" parent="R04" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R04c" connectable="0" parent="R04" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R05" edge="1" parent="1" source="Account" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.3;exitDx=0;exitDy=0;entryX=0.0;entryY=0.46511627906976744;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountAdminAssignment" tooltip="AccountAdminAssignment.AccountID references Account.AccountID" value="R05">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="845" y="145" />
+              <mxPoint x="845" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R05p" connectable="0" parent="R05" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R05c" connectable="0" parent="R05" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R06" edge="1" parent="1" source="AccountAdmin" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountAdminAssignment" tooltip="AccountAdminAssignment.AdminID references AccountAdmin.AdminID" value="R06">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1042.5" y="298" />
+              <mxPoint x="1042.5" y="298" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R06p" connectable="0" parent="R06" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R06c" connectable="0" parent="R06" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R07" edge="1" parent="1" source="Account" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.8666666666666667;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountAlias" tooltip="AccountAlias.AccountID references Account.AccountID" value="R07">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="230" />
+              <mxPoint x="405" y="775" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R07p" connectable="0" parent="R07" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R07c" connectable="0" parent="R07" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R08" edge="1" parent="1" source="Account" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.7666666666666667;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5333333333333333;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountMember" tooltip="AccountMember.AccountID references Account.AccountID" value="R08">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="215" />
+              <mxPoint x="800" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R08p" connectable="0" parent="R08" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R08c" connectable="0" parent="R08" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R09" edge="1" parent="1" source="Customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AccountMember" tooltip="AccountMember.CustomerID references Customer.CustomerID" value="R09">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="612.5" y="914" />
+              <mxPoint x="612.5" y="914" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R09p" connectable="0" parent="R09" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R09c" connectable="0" parent="R09" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R10" edge="1" parent="1" source="Customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.3333333333333333;exitDx=0;exitDy=0;entryX=0.0;entryY=0.29069767441860467;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="CustomerRelation" tooltip="CustomerRelation.FromCustomerID references Customer.CustomerID" value="R10 From">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R10p" connectable="0" parent="R10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R10c" connectable="0" parent="R10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R11" edge="1" parent="1" source="Customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.8;exitDx=0;exitDy=0;entryX=0.0;entryY=0.6976744186046512;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="CustomerRelation" tooltip="CustomerRelation.ToCustomerID references Customer.CustomerID" value="R11 To">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R11p" connectable="0" parent="R11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R11c" connectable="0" parent="R11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=25;fontStyle=1;" value="Figure 1 Accounts and Customers&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Native crow foot endpoints plus numeric min/max; dashed non-identifying links. Parent 0..* allows drafts.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="1170" x="35" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;align=left;fontSize=15;" value="Issued contracts require at least one benefit; active benefits require at least one premium.&lt;br&gt;Contract.AccountID is optional by design assumption. R30 must reference a sale on the same contract.&lt;br&gt;Model prepared in diagrams.net format; not a native erwin file. Source: team draft and course slides 5–9." vertex="1">
+          <mxGeometry height="75" width="1170" x="35" y="1210" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="OUm_orzU7oj0Fnd1tiHh" name="Figure 2 Associates and Sales">
+    <mxGraphModel dx="521" dy="671" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Associate" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Associate" vertex="1">
+          <mxGeometry height="128" width="285" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate__AssociateID" connectable="0" parent="Associate" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AssociateID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate__AssociateName" connectable="0" parent="Associate" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="AssociateName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate__ContactInformation" connectable="0" parent="Associate" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="ContactInformation" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate__AssociateStatus" connectable="0" parent="Associate" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="AssociateStatus" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="WritingNumber" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="WritingNumber" vertex="1">
+          <mxGeometry height="128" width="285" x="470" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="WritingNumber__WritingNumberID" connectable="0" parent="WritingNumber" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK WritingNumberID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="WritingNumber__AssociateID" connectable="0" parent="WritingNumber" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK AssociateID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="WritingNumber__LicenseNumber" connectable="0" parent="WritingNumber" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="LicenseNumber" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="WritingNumber__State" connectable="0" parent="WritingNumber" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="State" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ManagerContract" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__ManagerContractID" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK ManagerContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__WritingNumberID" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK WritingNumberID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__SitCode" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="SitCode" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__ParentManagerContractID" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=14;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK ParentManagerContractID (optional)" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__TerritoryID" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK TerritoryID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Territory" vertex="1">
+          <mxGeometry height="150" width="285" x="900" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__TerritoryID" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK TerritoryID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__TerritoryName" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="TerritoryName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__State" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="State" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__Region" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Region" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__District" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="District" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateAccountRole" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AssociateAccountRole" vertex="1">
+          <mxGeometry height="172" width="285" x="900" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateAccountRole__AssociateAccountRoleID" connectable="0" parent="AssociateAccountRole" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AssociateAccountRoleID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateAccountRole__ManagerContractID" connectable="0" parent="AssociateAccountRole" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK ManagerContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateAccountRole__AccountID" connectable="0" parent="AssociateAccountRole" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK AccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateAccountRole__RoleType" connectable="0" parent="AssociateAccountRole" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="RoleType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateAccountRole__StartDate" connectable="0" parent="AssociateAccountRole" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="StartDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateAccountRole__EndDate" connectable="0" parent="AssociateAccountRole" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="EndDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="Account" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Account" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountID" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__CompanyCode" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="CompanyCode" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountName" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="AccountName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__Address" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Address" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountStatus" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="AccountStatus" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateRelation" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AssociateRelation" vertex="1">
+          <mxGeometry height="128" width="285" x="40" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateRelation__AssociateRelationID" connectable="0" parent="AssociateRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AssociateRelationID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateRelation__FromAssociateID" connectable="0" parent="AssociateRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK FromAssociateID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateRelation__ToAssociateID" connectable="0" parent="AssociateRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK ToAssociateID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateRelation__RelationshipType" connectable="0" parent="AssociateRelation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="RelationshipType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="R12" edge="1" parent="1" source="Associate" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="WritingNumber" tooltip="WritingNumber.AssociateID references Associate.AssociateID" value="R12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="383.5" y="174" />
+              <mxPoint x="383.5" y="174" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R12p" connectable="0" parent="R12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R12c" connectable="0" parent="R12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R13" edge="1" parent="1" source="WritingNumber" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ManagerContract" tooltip="ManagerContract.WritingNumberID references WritingNumber.WritingNumberID" value="R13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="612.5" y="329" />
+              <mxPoint x="612.5" y="329" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R13p" connectable="0" parent="R13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R13c" connectable="0" parent="R13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R14" edge="1" parent="1" source="ManagerContract" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERzeroToOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.23333333333333334;exitDx=0;exitDy=0;entryX=0.0;entryY=0.8666666666666667;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ManagerContract" tooltip="ManagerContract.ParentManagerContractID references ManagerContract.ManagerContractID" value="R14 Parent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="455" />
+              <mxPoint x="400" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R14p" connectable="0" parent="R14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R14c" connectable="0" parent="R14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R15" edge="1" parent="1" source="Territory" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.6;exitDx=0;exitDy=0;entryX=1.0;entryY=0.4666666666666667;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ManagerContract" tooltip="ManagerContract.TerritoryID references Territory.TerritoryID" value="R15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="200" />
+              <mxPoint x="820" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R15p" connectable="0" parent="R15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R15c" connectable="0" parent="R15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R16" edge="1" parent="1" source="ManagerContract" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.8;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5232558139534884;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AssociateAccountRole" tooltip="AssociateAccountRole.ManagerContractID references ManagerContract.ManagerContractID" value="R16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="855" y="540" />
+              <mxPoint x="855" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R16p" connectable="0" parent="R16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R16c" connectable="0" parent="R16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R17" edge="1" parent="1" source="Account" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.8;exitDx=0;exitDy=0;entryX=0.0;entryY=0.6976744186046512;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AssociateAccountRole" tooltip="AssociateAccountRole.AccountID references Account.AccountID" value="R17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R17p" connectable="0" parent="R17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R17c" connectable="0" parent="R17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R18" edge="1" parent="1" source="Associate" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.24561403508771928;exitY=1.0;exitDx=0;exitDy=0;entryX=0.24561403508771928;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AssociateRelation" tooltip="AssociateRelation.FromAssociateID references Associate.AssociateID" value="R18 From">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R18p" connectable="0" parent="R18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R18c" connectable="0" parent="R18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R19" edge="1" parent="1" source="Associate" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.7017543859649122;exitY=1.0;exitDx=0;exitDy=0;entryX=0.7017543859649122;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AssociateRelation" tooltip="AssociateRelation.ToAssociateID references Associate.AssociateID" value="R19 To">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R19p" connectable="0" parent="R19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R19c" connectable="0" parent="R19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=25;fontStyle=1;" value="Figure 2 Associates and Sales&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Native crow foot endpoints plus numeric min/max; dashed non-identifying links. Parent 0..* allows drafts.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="1170" x="35" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;align=left;fontSize=15;" value="Issued contracts require at least one benefit; active benefits require at least one premium.&lt;br&gt;Contract.AccountID is optional by design assumption. R30 must reference a sale on the same contract.&lt;br&gt;Model prepared in diagrams.net format; not a native erwin file. Source: team draft and course slides 5–9." vertex="1">
+          <mxGeometry height="75" width="1170" x="35" y="940" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="RgGG4PinRpxkDMTjwJ5_" name="Figure 3A Contracts and Coverage">
+    <mxGraphModel dx="521" dy="671" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ProductPlan" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ProductPlan" vertex="1">
+          <mxGeometry height="128" width="285" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductPlan__ProductPlanID" connectable="0" parent="ProductPlan" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK ProductPlanID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductPlan__LineOfBusiness" connectable="0" parent="ProductPlan" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="LineOfBusiness" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductPlan__ProductSeries" connectable="0" parent="ProductPlan" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="ProductSeries" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductPlan__PlanName" connectable="0" parent="ProductPlan" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="PlanName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Contract" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__ContractID" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK ContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__ProductPlanID" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK ProductPlanID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__AccountID" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK AccountID (optional)" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__EffectiveDate" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="EffectiveDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__ContractStatus" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="ContractStatus" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="Account" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Account" vertex="1">
+          <mxGeometry height="150" width="285" x="900" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountID" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AccountID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__CompanyCode" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="CompanyCode" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountName" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="AccountName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__Address" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Address" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Account__AccountStatus" connectable="0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="AccountStatus" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractParty" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ContractParty" vertex="1">
+          <mxGeometry height="172" width="285" x="40" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractParty__ContractPartyID" connectable="0" parent="ContractParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK ContractPartyID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractParty__ContractID" connectable="0" parent="ContractParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK ContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractParty__CustomerID" connectable="0" parent="ContractParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK CustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractParty__PartyRole" connectable="0" parent="ContractParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="PartyRole" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractParty__StartDate" connectable="0" parent="ContractParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="StartDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractParty__EndDate" connectable="0" parent="ContractParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="EndDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Customer" vertex="1">
+          <mxGeometry height="150" width="285" x="40" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerID" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK CustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerName" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="CustomerName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__DateOfBirth" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="DateOfBirth" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__Email" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Email" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerType" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="CustomerType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractBenefit" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ContractBenefit" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractBenefit__BenefitID" connectable="0" parent="ContractBenefit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK BenefitID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractBenefit__ContractID" connectable="0" parent="ContractBenefit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK ContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractBenefit__BenefitType" connectable="0" parent="ContractBenefit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="BenefitType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractBenefit__RiderType" connectable="0" parent="ContractBenefit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="RiderType (optional for BASE)" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractBenefit__EffectiveDate" connectable="0" parent="ContractBenefit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="EffectiveDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="BenefitParty" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="BenefitParty" vertex="1">
+          <mxGeometry height="128" width="285" x="900" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="BenefitParty__BenefitPartyID" connectable="0" parent="BenefitParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK BenefitPartyID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="BenefitParty__BenefitID" connectable="0" parent="BenefitParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK BenefitID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="BenefitParty__CustomerID" connectable="0" parent="BenefitParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK CustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="BenefitParty__BeneficiaryRole" connectable="0" parent="BenefitParty" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="BeneficiaryRole" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ContractPremium" vertex="1">
+          <mxGeometry height="172" width="285" x="470" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__PremiumID" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK PremiumID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__BenefitID" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK BenefitID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__PremiumAmount" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="PremiumAmount" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__BillingFrequency" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="BillingFrequency" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__EffectiveDate" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="EffectiveDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__SalesHistoryID" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#fff0db;strokeColor=none;fontColor=#a54d16;" value="FK SalesHistoryID PROPOSED" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="R20" edge="1" parent="1" source="ProductPlan" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="Contract" tooltip="Contract.ProductPlanID references ProductPlan.ProductPlanID" value="R20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="411.5" y="174" />
+              <mxPoint x="411.5" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R20p" connectable="0" parent="R20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R20c" connectable="0" parent="R20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R21" edge="1" parent="1" source="Account" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERzeroToOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="Contract" tooltip="Contract.AccountID references Account.AccountID" value="R21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="813.5" y="185" />
+              <mxPoint x="813.5" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R21p" connectable="0" parent="R21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R21c" connectable="0" parent="R21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R22" edge="1" parent="1" source="Contract" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.7333333333333333;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ContractParty" tooltip="ContractParty.ContractID references Contract.ContractID" value="R22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="220" />
+              <mxPoint x="395" y="390" />
+              <mxPoint x="182.5" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R22p" connectable="0" parent="R22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R22c" connectable="0" parent="R22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R23" edge="1" parent="1" source="Customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ContractParty" tooltip="ContractParty.CustomerID references Customer.CustomerID" value="R23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="182.5" y="692" />
+              <mxPoint x="182.5" y="692" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R23p" connectable="0" parent="R23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R23c" connectable="0" parent="R23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R24" edge="1" parent="1" source="Contract" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ContractBenefit" tooltip="ContractBenefit.ContractID references Contract.ContractID" value="R24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="612.5" y="329" />
+              <mxPoint x="612.5" y="329" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R24p" connectable="0" parent="R24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R24c" connectable="0" parent="R24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R25" edge="1" parent="1" source="ContractBenefit" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="BenefitParty" tooltip="BenefitParty.BenefitID references ContractBenefit.BenefitID" value="R25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="827.5" y="505" />
+              <mxPoint x="827.5" y="494" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R25p" connectable="0" parent="R25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R25c" connectable="0" parent="R25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R26" edge="1" parent="1" source="Customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.703125;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="BenefitParty" tooltip="BenefitParty.CustomerID references Customer.CustomerID" value="R26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="825" />
+              <mxPoint x="380" y="985" />
+              <mxPoint x="1230" y="985" />
+              <mxPoint x="1230" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R26p" connectable="0" parent="R26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R26c" connectable="0" parent="R26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R27" edge="1" parent="1" source="ContractBenefit" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ContractPremium" tooltip="ContractPremium.BenefitID references ContractBenefit.BenefitID" value="R27">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="612.5" y="649" />
+              <mxPoint x="612.5" y="649" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R27p" connectable="0" parent="R27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R27c" connectable="0" parent="R27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=25;fontStyle=1;" value="Figure 3A Contracts and Coverage&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Native crow foot endpoints plus numeric min/max; dashed non-identifying links. Parent 0..* allows drafts.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="1170" x="35" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;align=left;fontSize=15;" value="Issued contracts require at least one benefit; active benefits require at least one premium.&lt;br&gt;Contract.AccountID is optional by design assumption. R30 must reference a sale on the same contract.&lt;br&gt;Model prepared in diagrams.net format; not a native erwin file. Source: team draft and course slides 5–9." vertex="1">
+          <mxGeometry height="75" width="1170" x="35" y="1040" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="DjGa6LYzmLH4Ktauxb8C" name="Figure 3B Premiums Sales and Compensation">
+    <mxGraphModel dx="1271" dy="1637" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Contract" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Contract" vertex="1">
+          <mxGeometry height="150" width="285" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__ContractID" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK ContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__ProductPlanID" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK ProductPlanID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__AccountID" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK AccountID (optional)" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__EffectiveDate" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="EffectiveDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Contract__ContractStatus" connectable="0" parent="Contract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="ContractStatus" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ManagerContract" vertex="1">
+          <mxGeometry height="150" width="285" x="900" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__ManagerContractID" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK ManagerContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__WritingNumberID" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK WritingNumberID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__SitCode" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="SitCode" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__ParentManagerContractID" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=14;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK ParentManagerContractID (optional)" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ManagerContract__TerritoryID" connectable="0" parent="ManagerContract" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK TerritoryID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractSalesHistory" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ContractSalesHistory" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractSalesHistory__SalesHistoryID" connectable="0" parent="ContractSalesHistory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK SalesHistoryID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractSalesHistory__ContractID" connectable="0" parent="ContractSalesHistory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK ContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractSalesHistory__ManagerContractID" connectable="0" parent="ContractSalesHistory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK ManagerContractID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractSalesHistory__SoldAt" connectable="0" parent="ContractSalesHistory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="SoldAt" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractSalesHistory__ActionType" connectable="0" parent="ContractSalesHistory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="ActionType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ContractPremium" vertex="1">
+          <mxGeometry height="172" width="285" x="470" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__PremiumID" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK PremiumID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__BenefitID" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK BenefitID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__PremiumAmount" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="PremiumAmount" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__BillingFrequency" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="BillingFrequency" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__EffectiveDate" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="EffectiveDate" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="ContractPremium__SalesHistoryID" connectable="0" parent="ContractPremium" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#fff0db;strokeColor=none;fontColor=#a54d16;" value="FK SalesHistoryID PROPOSED" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="CommissionAllocation" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="CommissionAllocation" vertex="1">
+          <mxGeometry height="128" width="285" x="40" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="CommissionAllocation__CommissionID" connectable="0" parent="CommissionAllocation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK CommissionID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="CommissionAllocation__PremiumID" connectable="0" parent="CommissionAllocation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK PremiumID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="CommissionAllocation__RecipientAssociateID" connectable="0" parent="CommissionAllocation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK RecipientAssociateID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="CommissionAllocation__CommissionAmount" connectable="0" parent="CommissionAllocation" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="CommissionAmount" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Associate" vertex="1">
+          <mxGeometry height="128" width="285" x="40" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate__AssociateID" connectable="0" parent="Associate" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK AssociateID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate__AssociateName" connectable="0" parent="Associate" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="AssociateName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate__ContactInformation" connectable="0" parent="Associate" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="ContactInformation" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Associate__AssociateStatus" connectable="0" parent="Associate" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="AssociateStatus" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductionCredit" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="ProductionCredit" vertex="1">
+          <mxGeometry height="128" width="285" x="900" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductionCredit__CreditID" connectable="0" parent="ProductionCredit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK CreditID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductionCredit__PremiumID" connectable="0" parent="ProductionCredit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK PremiumID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductionCredit__TerritoryID" connectable="0" parent="ProductionCredit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK TerritoryID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductionCredit__CreditAmount" connectable="0" parent="ProductionCredit" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="CreditAmount" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Territory" vertex="1">
+          <mxGeometry height="150" width="285" x="900" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__TerritoryID" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK TerritoryID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__TerritoryName" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="TerritoryName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__State" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="State" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__Region" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Region" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Territory__District" connectable="0" parent="Territory" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="District" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateBeneficiary" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="AssociateBeneficiary" vertex="1">
+          <mxGeometry height="128" width="285" x="470" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateBeneficiary__DesignationID" connectable="0" parent="AssociateBeneficiary" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK DesignationID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateBeneficiary__AssociateID" connectable="0" parent="AssociateBeneficiary" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#526d85;" value="FK AssociateID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateBeneficiary__CustomerID" connectable="0" parent="AssociateBeneficiary" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#526d85;" value="FK CustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="AssociateBeneficiary__Share" connectable="0" parent="AssociateBeneficiary" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Share" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer" parent="1" style="shape=swimlane;horizontal=1;startSize=32;rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#dce9f6;swimlaneFillColor=#ffffff;strokeColor=#8baac8;fontColor=#1e4268;" value="Customer" vertex="1">
+          <mxGeometry height="150" width="285" x="470" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerID" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#28618f;" value="PK CustomerID" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerName" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="CustomerName" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__DateOfBirth" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="DateOfBirth" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__Email" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#ffffff;strokeColor=none;fontColor=#172334;" value="Email" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="Customer__CustomerType" connectable="0" parent="Customer" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingTop=0;fontFamily=Arial;fontSize=15;fillColor=#f3f7fb;strokeColor=none;fontColor=#172334;" value="CustomerType" vertex="1">
+          <mxGeometry height="22" width="283" x="1" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="R28" edge="1" parent="1" source="Contract" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ContractSalesHistory" tooltip="ContractSalesHistory.ContractID references Contract.ContractID" value="R28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="397.5" y="175" />
+              <mxPoint x="397.5" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R28p" connectable="0" parent="R28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R28c" connectable="0" parent="R28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R29" edge="1" parent="1" source="ManagerContract" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ContractSalesHistory" tooltip="ContractSalesHistory.ManagerContractID references ManagerContract.ManagerContractID" value="R29">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="841.5" y="175" />
+              <mxPoint x="841.5" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R29p" connectable="0" parent="R29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R29c" connectable="0" parent="R29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R30" edge="1" parent="1" source="ContractSalesHistory" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;fontColor=#aa4d12;strokeColor=#aa4d12;startFill=1;endFill=1;startSize=12;endSize=12;" target="ContractPremium" tooltip="ContractPremium.SalesHistoryID references ContractSalesHistory.SalesHistoryID" value="R30 PROPOSED">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="612.5" y="319" />
+              <mxPoint x="612.5" y="319" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R30p" connectable="0" parent="R30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R30c" connectable="0" parent="R30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R31" edge="1" parent="1" source="ContractPremium" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="CommissionAllocation" tooltip="CommissionAllocation.PremiumID references ContractPremium.PremiumID" value="R31">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="397.5" y="506" />
+              <mxPoint x="397.5" y="484" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R31p" connectable="0" parent="R31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R31c" connectable="0" parent="R31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R32" edge="1" parent="1" source="Associate" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="CommissionAllocation" tooltip="CommissionAllocation.RecipientAssociateID references Associate.AssociateID" value="R32">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="182.5" y="655" />
+              <mxPoint x="182.5" y="655" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R32p" connectable="0" parent="R32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R32c" connectable="0" parent="R32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R33" edge="1" parent="1" source="ContractPremium" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ProductionCredit" tooltip="ProductionCredit.PremiumID references ContractPremium.PremiumID" value="R33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="813.5" y="506" />
+              <mxPoint x="813.5" y="484" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R33p" connectable="0" parent="R33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R33c" connectable="0" parent="R33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R34" edge="1" parent="1" source="Territory" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="ProductionCredit" tooltip="ProductionCredit.TerritoryID references Territory.TerritoryID" value="R34">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1042.5" y="639" />
+              <mxPoint x="1042.5" y="639" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R34p" connectable="0" parent="R34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R34c" connectable="0" parent="R34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R35" edge="1" parent="1" source="Associate" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AssociateBeneficiary" tooltip="AssociateBeneficiary.AssociateID references Associate.AssociateID" value="R35">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="411.5" y="794" />
+              <mxPoint x="411.5" y="794" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R35p" connectable="0" parent="R35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R35c" connectable="0" parent="R35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R36" edge="1" parent="1" source="Customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=ERzeroToMany;startArrow=ERmandOne;fontFamily=Arial;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;fontColor=#536878;strokeColor=#536878;startFill=1;endFill=1;startSize=12;endSize=12;" target="AssociateBeneficiary" tooltip="AssociateBeneficiary.CustomerID references Customer.CustomerID" value="R36">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="612.5" y="928" />
+              <mxPoint x="612.5" y="928" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R36p" connectable="0" parent="R36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="R36c" connectable="0" parent="R36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=25;fontStyle=1;" value="Figure 3B Premiums Sales and Compensation&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Native crow foot endpoints plus numeric min/max; dashed non-identifying links. Parent 0..* allows drafts.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="1170" x="35" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;align=left;fontSize=15;" value="Issued contracts require at least one benefit; active benefits require at least one premium.&lt;br&gt;Contract.AccountID is optional by design assumption. R30 must reference a sale on the same contract.&lt;br&gt;Model prepared in diagrams.net format; not a native erwin file. Source: team draft and course slides 5–9.&lt;br&gt;Only NEW_POLICY or ADD_COVERAGE can originate premiums; SERVICE_TRANSFER cannot." vertex="1">
+          <mxGeometry height="100" width="1170" x="35" y="1235" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
