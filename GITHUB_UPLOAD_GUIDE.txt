@@ -1,6 +1,0 @@
-1. Create a GitHub repository (private or public as permitted by your course).
-2. Upload the CONTENTS of this folder, preserving Part_I through Part_IV subfolders.
-3. Ensure no .env, DATABASE_URL, passwords, or local virtual environments are uploaded.
-4. Copy the REAL repo URL into the report line [ADD VERIFIED GITHUB REPOSITORY URL BEFORE SUBMISSION].
-5. Check README and code open on GitHub; set repository access as required by the grader.
-6. Submit the final zip through Brightspace.
